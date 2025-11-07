@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="task-box">
+  <h2>Update Tasks</h2>
+  <form action="{{ url_for('tasks.update', task_id=task.id) }}" method="POST" class="task-form">
+    <input type="text" name="title" value="{{task.title}}" required>
+    <button type="submit" class="btn">Update</button>
+  </form>
+</div>
+{% endblock content %}
